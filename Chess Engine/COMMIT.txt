@@ -1,0 +1,9 @@
+CS321 submission export
+Project: CS321-Chess-Engine
+Group: 39
+Branch: main
+Commit: 1da425e8fe8c11d01c69c743fc4c5d8fe1f5d2cc
+Commit time: 2026-12-10 22:56:03 +0300 (Europe/Istanbul), 2026-12-10T19:56:03Z
+Final tag: final-cs321-chess-engine, created 2026-12-10 23:59:18 +0300 (Europe/Istanbul) (Final submission (deadline) at 2026-12-10T20:59:18.224Z)
+Files: 14
+Personal branches are not included; they stay in the course's central repository.
